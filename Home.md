@@ -22,7 +22,8 @@ Git Basic Wiki
 3. Git for windows 다운로드 / 설정
 4. Repository의 개념
 5. Github에서 Empty Repository 생성
-6. 파일을 생성하고, commit 하기.
-7. Commit Push하기.
-8. Branch의 개념 + Branch 생성 후 Push해 보기.
-9. Pull Request, 코드의 합성!
+6. Repository Clone 하기
+7. 파일을 생성하고, commit 하기.
+8. Commit Push하기.
+9. Branch의 개념 + Branch 생성 후 Push해 보기.
+10. Pull Request, 코드의 합성!
