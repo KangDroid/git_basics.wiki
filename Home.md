@@ -26,4 +26,6 @@ Git Basic Wiki
 7. 파일을 생성하고, commit 하기.
 8. Commit Push하기.
 9. Branch의 개념 + Branch 생성 후 Push해 보기.
-10. Pull Request, 코드의 합성!
+10. Clone --> Commit --> Push의 흐름 + branch
+11. 각 명령어에 대한 부가 설명(Cheatsheet)
+12. Pull Request, 코드의 합성![작성 예정]
