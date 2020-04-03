@@ -27,5 +27,6 @@ Git Basic Wiki
 8. Commit Push하기.
 9. Branch의 개념 + Branch 생성 후 Push해 보기.
 10. Clone --> Commit --> Push의 흐름 + branch
-11. 각 명령어에 대한 부가 설명(Cheatsheet)
-12. Pull Request, 코드의 합성![작성 예정]
+11. 특: Remote의 개념과, git push의 비밀
+12. 각 명령어에 대한 부가 설명(Cheatsheet)
+13. Pull Request, 코드의 합성![작성 예정]
